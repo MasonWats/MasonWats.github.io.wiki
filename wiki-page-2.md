@@ -1,0 +1,1 @@
+Example of additional wiki page
